@@ -94,5 +94,5 @@ Rerun every quarter, with the same window and threshold, and keep the old report
 
 ## Sources
 
-- [DORA metrics](https://dora.dev/guides/dora-metrics/): the delivery metrics this playbook maps to. DORA has since extended its set, so check the site for current definitions.
+- [DORA metrics](https://dora.dev/guides/dora-metrics-four-keys/): the delivery metrics this playbook maps to. DORA has since extended its set, so check the site for current definitions.
 - The 400-line change size default, the Proxy definitions and the reading table are this repository's judgment. They have not been validated across companies.
