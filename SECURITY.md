@@ -10,7 +10,7 @@ Markdown playbooks and templates, and Python scripts that use only the standard 
 
 ## Report a problem privately
 
-Use GitHub's private reporting: open the **Security** tab of this repository and choose **Report a vulnerability**. Please do not open a public issue for a security problem.
+Use GitHub's private reporting: open the **Security and quality** tab of this repository and choose **Report a vulnerability**. Please do not open a public issue for a security problem.
 
 If that option is not available to you, open an issue that says only that you have a security report, with no details, and I will contact you.
 
